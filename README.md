@@ -1,10 +1,6 @@
 # Hi, I'm regiolantus
 
-My [personal site](https://regiolantus.github.io).
-
-## What I'm working on
-
-- **[regiolantus.github.io](https://github.com/regiolantus/regiolantus.github.io)**: Personal site: a Jekyll blog/photo log 
+Under construction!
 
 ---
 
